@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+}
+:root {
+    --border: 1px solid #e4dcc9;
+    --sp-sm: 5px;
+    --sp-mid: 10px;
+    --sp-lg: 20px;
+    --border-radius: 10px;
+    --background-color: #faf6ee;
+    --card: #ffffff;
+    --color: #24301f;
+    --primary: #4f6b2f;
+    --on-primary: #faf6ee;
+    --btns: #e8962e;
+    --btns-hover: #d48220;
+    --btn-text: #24301f;
+}
+:root[data-theme='dark'] {
+    --background-color: #161a13;
+    --card: #20261b;
+    --color: #f1ede2;
+    --primary: #a3c468;
+    --btns: #e8962e;
+    --on-primary: #161a13;
+    --btns-hover: #f5b961;
+    --btn-text: #161a13;
+    --border: 1px solid #38412f;
+}
+body {
+    background-color: var(--background-color);
+    color: var(--color);
+}
+h1,
+h2,
+h3 {
+    color: var(--primary);
+}
+
+.flex-column {
+    flex-direction: column;
+    display: flex;
+}
+.flex-row {
+    display: flex;
+}
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.max-width {
+    max-width: 100px;
+}
+.active {
+    font-weight: bold;
+}
+
+.nav {
+    gap: var(--sp-lg);
+    padding: var(--sp-mid);
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border-radius: var(--border-radius);
+}
+.meals-filter-menu {
+    padding: var(--sp-mid);
+}
+.meals-dishes {
+    gap: var(--sp-lg);
+}
+.wrapper {
+    gap: var(--sp-sm);
+}
+.meal-wrapper {
+    border-radius: var(--border-radius);
+    border: var(--border);
+    background-color: var(--card);
+    gap: var(--sp-mid);
+    padding: var(--sp-mid);
+    max-width: 300px;
+}
+.small {
+    font-size: 12px;
+}
+.mesasage {
+    border-radius: var(--border-radius);
+}
+.btn {
+    background-color: var(--btns);
+    color: var(--btn-text);
+    border-radius: var(--border-radius);
+    padding: var(--sp-sm);
+    outline: transparent;
+    border: none;
+    transition: 0.3s ease-in-out all;
+    cursor: pointer;
+}
+.btn:hover {
+    transform: scale(1.1);
+    background-color: var(--btns-hover);
+}
+.number {
+    display: inline-block;
+}
+.input {
+    border-radius: var(--border-radius);
+    outline: transparent;
+    border: var(--border);
+    padding: var(--sp-sm);
+}
+.filter-wrapper {
+    gap: var(--sp-mid);
+    margin: var(--sp-lg) 0;
+}
+.footer {
+    background-color: var(--primary);
+    padding: var(--sp-mid);
+    border-radius: var(--border-radius);
+    color: var(--on-primary);
+}

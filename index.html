@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>simple articles editor</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Dongle&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <nav class="nav flex-row flex-center">
+                <div class="wrapper flex-center">
+                    <label for="font">font changer</label>
+                    <select id="font" class="input">
+                        <option value="Ubuntu">ubuntu</option>
+                        <option value="Cairo">cairo</option>
+                        <option value="Dongle">dongle</option>
+                    </select>
+                </div>
+                <div class="wrapper">
+                    <button class="bold btn">B</button>
+                </div>
+                <div class="wrapper flex-center"><button class="minus btn">-</button><span class="number"></span><button class="plus btn">+</button></div>
+                <div class="wrapper">
+                    <button type="button" class="invert input">invert themes</button>
+                </div>
+            </nav>
+        </header>
+
+        <section class="meals-filter-menu">
+            <h1 class="flex-center">build your lunch break</h1>
+            <div class="flex-row flex-center filter-wrapper">
+                <div class="wrapper flex-center">
+                    <label for="category">category</label>
+                    <select id="category" class="max-width input">
+                        <option value="all">all meals</option>
+                        <option value="breakfast">breakfast</option>
+                        <option value="dinner">dinner</option>
+                        <option value="lunch">lunch</option>
+                    </select>
+                </div>
+                <div class="wrapper flex-center">
+                    <label for="vegetarian">vegetarian</label>
+                    <input type="checkbox" id="vegetarian" />
+                </div>
+                <div class="wrapper flex-center">
+                    <label for="price-range">max price</label>
+                    <input type="range" id="price-range" min="5" max="30" value="5" class="max-width" />
+                </div>
+            </div>
+            <div class="meals-dishes flex-row"></div>
+        </section>
+        <footer class="footer flex-center">
+            <p>all rights reserved to @sandra2026</p>
+        </footer>
+        <script type="module" src="main.js"></script>
+    </body>
+</html>
